@@ -1,0 +1,30 @@
+{
+  "owner": "dirudomelon",
+  "apps": [
+    {
+      "name": "App dirudomelon 1 (ZIP)",
+      "url": "https://github.com/dirudomelon/PACKS-CFW-NX/releases/download/23.6.0/app1.zip",
+      "dest": "sdmc:/switch/app1/"
+    },
+    {
+      "name": "App dirudomelon 2 (NRO)",
+      "url": "https://github.com/dirudomelon/PACKS-CFW-NX/releases/download/23.6.0/app2.nro",
+      "dest": "sdmc:/switch/app2/app2.nro"
+    },
+    {
+      "name": "App dirudomelon 3 (ZIP)",
+      "url": "https://github.com/dirudomelon/PACKS-CFW-NX/releases/download/23.6.0/app3.zip",
+      "dest": "sdmc:/switch/app3/"
+    },
+    {
+      "name": "App dirudomelon 4 (NRO)",
+      "url": "https://github.com/dirudomelon/PACKS-CFW-NX/releases/download/23.6.0/app4.nro",
+      "dest": "sdmc:/switch/app4/app4.nro"
+    },
+    {
+      "name": "App dirudomelon 5 (ZIP)",
+      "url": "https://github.com/dirudomelon/PACKS-CFW-NX/releases/download/23.6.0/app5.zip",
+      "dest": "sdmc:/switch/app5/"
+    }
+  ]
+}

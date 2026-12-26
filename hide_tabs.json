@@ -1,0 +1,22 @@
+{
+    "about": true,
+    "apps": false,
+    "atmosphere": false,
+    "browser": false,
+    "cfw": true,
+    "cheats": false,
+    "cleanup": false,
+    "createforwarder": false,
+    "custom": true,
+    "downloadpayload": false,
+    "firmwares": false,
+    "jccolor": false,
+    "language": false,
+    "manageforwarders": false,
+    "move": false,
+    "netsettings": false,
+    "synctime": false,
+    "outdatedtitles": false,
+    "pccolor": false,
+    "rebootpayload": false
+}

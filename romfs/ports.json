@@ -1,0 +1,30 @@
+{
+  "owner": "dirudomelon",
+  "ports": [
+    {
+      "name": "Port dirudomelon 1 (ZIP)",
+      "url": "https://github.com/dirudomelon/PACKS-CFW-NX/releases/download/23.6.0/port1.zip",
+      "dest": "sdmc:/switch/port1/"
+    },
+    {
+      "name": "Port dirudomelon 2 (NRO)",
+      "url": "https://github.com/dirudomelon/PACKS-CFW-NX/releases/download/23.6.0/port2.nro",
+      "dest": "sdmc:/switch/port2/port2.nro"
+    },
+    {
+      "name": "Port dirudomelon 3 (ZIP)",
+      "url": "https://github.com/dirudomelon/PACKS-CFW-NX/releases/download/23.6.0/port3.zip",
+      "dest": "sdmc:/switch/port3/"
+    },
+    {
+      "name": "Port dirudomelon 4 (NRO)",
+      "url": "https://github.com/dirudomelon/PACKS-CFW-NX/releases/download/23.6.0/port4.nro",
+      "dest": "sdmc:/switch/port4/port4.nro"
+    },
+    {
+      "name": "Port dirudomelon 5 (ZIP)",
+      "url": "https://github.com/dirudomelon/PACKS-CFW-NX/releases/download/23.6.0/port5.zip",
+      "dest": "sdmc:/switch/port5/"
+    }
+  ]
+}

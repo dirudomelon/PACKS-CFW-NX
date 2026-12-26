@@ -1,0 +1,30 @@
+{
+  "owner": "dirudomelon",
+  "cfw": [
+    {
+      "name": "PACK 23.6.0 + FIRMWARE 23.6.0 (PACK.DIRU.zip)",
+      "url": "https://github.com/dirudomelon/PACKS-CFW-NX/releases/download/23.6.0/PACK.DIRU.zip",
+      "dest": "sdmc:/"
+    },
+    {
+      "name": "PACK 23.5.0 + FIRMWARE 23.5.0 (PACK.DIRU.zip)",
+      "url": "https://github.com/dirudomelon/PACKS-CFW-NX/releases/download/23.5.0/PACK.DIRU.zip",
+      "dest": "sdmc:/"
+    },
+    {
+      "name": "PACK 23.0.1 + FIRMWARE 23.0.1 (PACK.DIRU.zip)",
+      "url": "https://github.com/dirudomelon/PACKS-CFW-NX/releases/download/23.0.1/PACK.DIRU.zip",
+      "dest": "sdmc:/"
+    },
+    {
+      "name": "PACK 23.0.0 + FIRMWARE 23.0.0 (PACK.DIRU.zip)",
+      "url": "https://github.com/dirudomelon/PACKS-CFW-NX/releases/download/23.0.0/PACK.DIRU.zip",
+      "dest": "sdmc:/"
+    },
+    {
+      "name": "Pack CFW 22.5.0 + Firmware 22.5.0 (PACK.DIRU.zip)",
+      "url": "https://github.com/dirudomelon/PACKS-CFW-NX/releases/download/22.5.0/PACK.DIRU.zip",
+      "dest": "sdmc:/"
+    }
+  ]
+}
